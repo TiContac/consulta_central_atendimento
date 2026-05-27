@@ -1,0 +1,13 @@
+[Status] Criando arquivos .gitignore e sync.bat...
+# Pastas e arquivos ignorados
+__pycache__/
+venv/
+dados/
+build/
+dist/
+
+# arquivos a ignorar
+*.pyc
+*.
+*.ipynb
+sync.bat
